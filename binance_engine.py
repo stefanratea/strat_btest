@@ -700,7 +700,7 @@ async def wss_hello(websocket):
       TRADERS.add(Trader(data, colors[len(TRADERS)], 10, websocket))
       update_UP(len(TRADERS))
   except websockets.ConnectionClosed:
-    print(" WTFFFFF CLIENT DICTONNECTED \n\n\n")
+    print("  CLIENT DICTONNECTED \n\n\n")
     result = [x for x in TRADERS if x.websocket == websocket]
     TRADERS.remove(result[0])
     update_UP(len(TRADERS))
@@ -711,7 +711,7 @@ async def wss_send_message(trader, message):
   try:
     await trader.websocket.send(message)
   except websockets.ConnectionClosed:
-    print(" WTFFFFF CLIENT DICTONNECTED FROM WSS SEND MESSAGE \n\n\n\n")
+    print("  CLIENT DICTONNECTED FROM WSS SEND MESSAGE \n\n\n\n")
 
 def wss_server():
     loop = asyncio.new_event_loop()

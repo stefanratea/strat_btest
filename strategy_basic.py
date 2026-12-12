@@ -43,11 +43,11 @@ class StrategyBasic:
                         
                     result = [x for x in self.open_orders if x.order_id == jline['o']['i'] and x.order_name == jline['o']['c'] and jline['o']['X'] == "CANCELED"]
                     if result != []:
-                        print("#@$%#^$&%$#@@%#^$&$$#@@#%^$ WHAT DAFQ HAPPENED HOW DID YOU CANCEL MY ORDER !!!! ")
+                        print("#@$%#^$&%$#@@%#^$&$$#@@#%^$ HAPPENED HOW DID YOU CANCEL MY ORDER !!!! ")
                         return
                     result = [x for x in self.open_orders if x.order_id == jline['o']['i'] and x.order_name == jline['o']['c'] and jline['o']['X'] == "EXPIRED"]
                     if result != []:
-                        print("#@$%#^$&%$#@@%#^$&$$#@@#%^$ WHAT DAFQ HAPPENED HOW DID YOU EXPIRE !!!!! ")
+                        print("#@$%#^$&%$#@@%#^$&$$#@@#%^$ HAPPENED HOW DID YOU EXPIRE !!!!! ")
                     
             case "ACCOUNT_UPDATE":
                 self.on_account_update(jline['a']['B'], jline['a']['P'])

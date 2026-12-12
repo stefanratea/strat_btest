@@ -295,7 +295,7 @@ def trade_on_time(end_minute):
             last_predict_price = last_avg_price
           TP_HIT = False
       else:
-        print("SHIIIIITTT what is going on?")
+        print("what is going on?")
 
       start_minute += timedelta(seconds=seconds)
       index_minute += 1
